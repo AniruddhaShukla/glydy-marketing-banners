@@ -1,0 +1,28 @@
+{
+  "shared": {
+    "palette": {
+      "accent": "#2FAFC6"
+    },
+    "canvas": {
+      "size": 1200
+    }
+  },
+  "banners": [
+    "configs/inbound-delay.json",
+    "configs/rotation-cascade.json",
+    "configs/evening-risk.json",
+    "configs/gate-head-start.json",
+    {
+      "name": "weather-fine",
+      "badge": "Inbound aircraft intel",
+      "headline": "The weather's fine.\n*Your plane is stuck in Denver.*",
+      "stat": {
+        "value": "40%",
+        "label": "of delays start with a late inbound aircraft."
+      },
+      "logo": {
+        "position": "bottom-left"
+      }
+    }
+  ]
+}

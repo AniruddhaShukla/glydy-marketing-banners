@@ -1,0 +1,16 @@
+{
+  "name": "gate-head-start",
+  "badge": "Gate buffer",
+  "headline": "Know before the *gate agent* does.",
+  "subtitle": "Glydy tracks your inbound aircraft in real time, so you see a delay coming while the departure board still says on time. Grab dinner, not a panic sprint.",
+  "logo": {
+    "position": "top-left"
+  },
+  "layout": {
+    "valign": "center"
+  },
+  "output": "output/gate-head-start.png",
+  "type": {
+    "headline_size": 112
+  }
+}

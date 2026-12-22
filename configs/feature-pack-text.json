@@ -1,0 +1,162 @@
+{
+  "shared": {
+    "canvas": {
+      "size": 1200
+    },
+    "palette": {
+      "accent": "#2FAFC6"
+    }
+  },
+  "banners": [
+    {
+      "name": "04-pilot-weather",
+      "badge": "Pilot weather",
+      "headline": "The weather pilots fly by.\n*Now on your phone.*",
+      "subtitle": "Cloud ceiling, visibility, crosswind and storms forecast for your takeoff and landing. These are the same reports the cockpit reads.",
+      "logo": {
+        "position": "top-right"
+      },
+      "footer": "Glydy Plus · Pilot Weather",
+      "output": "output/feature-pack/04-pilot-weather.png"
+    },
+    {
+      "name": "05-conditions",
+      "badge": "Airport conditions",
+      "headline": "Ground stop in Newark?\n*Know before you leave.*",
+      "subtitle": "FAA delays and ground stops at both your airports, plus your airline's on-time picture, all in one glance.",
+      "logo": {
+        "position": "bottom-right"
+      },
+      "footer": "Glydy Plus · Conditions",
+      "output": "output/feature-pack/05-conditions.png"
+    },
+    {
+      "name": "06-stats-around-the-world",
+      "badge": "Your flying, in numbers",
+      "headline": "16× around the world.\n*Glydy counted every mile.*",
+      "subtitle": "Flights, miles, hours aloft, airports and countries. Your whole flying life on one screen.",
+      "stat": {
+        "value": "408,380",
+        "label": "miles across 307 flights and 1,061 hours aloft."
+      },
+      "layout": {
+        "order": [
+          "headline",
+          "stat",
+          "subtitle"
+        ]
+      },
+      "canvas": {
+        "background": "#0B0F14"
+      },
+      "palette": {
+        "primary": "#FFFFFF",
+        "secondary": "#9CA3AF",
+        "accent_text": "#5FD0E3",
+        "badge_bg": "#10262C"
+      },
+      "logo": {
+        "position": "top-right"
+      },
+      "footer": "Glydy · Stats",
+      "output": "output/feature-pack/06-stats-around-the-world.png"
+    },
+    {
+      "name": "07-worst-delay",
+      "badge": "Delay history",
+      "headline": "Your worst delay:\n*6 hours 36 minutes.*",
+      "subtitle": "Glydy keeps score: how often you're on time, your average delay, and the one you'd rather forget.",
+      "stat": {
+        "value": "72%",
+        "label": "of your flights arrived on time."
+      },
+      "layout": {
+        "order": [
+          "headline",
+          "subtitle",
+          "stat"
+        ]
+      },
+      "logo": {
+        "position": "bottom-right"
+      },
+      "footer": "Glydy · Stats",
+      "output": "output/feature-pack/07-worst-delay.png"
+    },
+    {
+      "name": "11-alternate-flights",
+      "badge": "Alternate flights",
+      "headline": "Flight cancelled.\n*Plan B in seconds.*",
+      "subtitle": "Glydy lists every other non-stop on your route that day, before the rebooking line forms.",
+      "logo": {
+        "position": "top-right"
+      },
+      "footer": "Glydy Plus · Alternate Flights",
+      "output": "output/feature-pack/11-alternate-flights.png"
+    },
+    {
+      "name": "13-passport-control-DRAFT",
+      "badge": "Passport control",
+      "headline": "Landing at JFK at 4 PM?\n*Expect a 45-minute line.*",
+      "subtitle": "See the typical US passport-control wait for the hour you land, for US and non-US passports.",
+      "stat": {
+        "value": "45 min",
+        "label": "typical wait, non-US passports, 4–5 PM. *15 min* with a US passport."
+      },
+      "logo": {
+        "position": "top-right"
+      },
+      "footer": "Glydy Plus · Passport Control",
+      "output": "output/feature-pack/13-passport-control-DRAFT.png"
+    },
+    {
+      "name": "15-weather-both-ends",
+      "badge": "Weather at both ends",
+      "headline": "Leaving at 77°.\n*Landing at 35°. Bring a jacket.*",
+      "subtitle": "Glydy shows the weather at takeoff and at landing, for the hour you'll actually be there.",
+      "stat": {
+        "value": "−42°",
+        "label": "Miami to Kansas City, same night."
+      },
+      "logo": {
+        "position": "bottom-right"
+      },
+      "footer": "Glydy · Weather at both ends",
+      "output": "output/feature-pack/15-weather-both-ends.png"
+    },
+    {
+      "name": "19-atc-callsign",
+      "badge": "Avgeek",
+      "headline": "Not “AA 1397.”\n*To ATC, it’s “American 1397.”*",
+      "subtitle": "Glydy shows the callsign, airline codes and alliance behind every flight number.",
+      "logo": {
+        "position": "top-right"
+      },
+      "footer": "Glydy · Airline details",
+      "output": "output/feature-pack/19-atc-callsign.png"
+    },
+    {
+      "name": "20-home-airport",
+      "badge": "Your flying, in numbers",
+      "headline": "1 in 4 flights through MCI.\n*Glydy knows your home base.*",
+      "stat": {
+        "value": "27%",
+        "label": "of flights started or ended in Kansas City: 53 departures, 31 arrivals."
+      },
+      "canvas": {
+        "background": "#0B0F14"
+      },
+      "palette": {
+        "primary": "#FFFFFF",
+        "secondary": "#9CA3AF",
+        "accent_text": "#5FD0E3",
+        "badge_bg": "#10262C"
+      },
+      "logo": {
+        "position": "bottom-right"
+      },
+      "footer": "Glydy · Stats",
+      "output": "output/feature-pack/20-home-airport.png"
+    }
+  ]
+}

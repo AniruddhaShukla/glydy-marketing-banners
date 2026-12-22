@@ -1,0 +1,22 @@
+{
+  "name": "evening-risk",
+  "badge": "Evening flight risk",
+  "headline": "Flying tonight?\n*Watch this morning.*",
+  "subtitle": "An evening departure is often your aircraft's fifth or sixth leg of the day. Glydy watches every leg before yours.",
+  "stat": {
+    "value": "4 – 6",
+    "label": "legs a typical aircraft flies before your evening departure."
+  },
+  "layout": {
+    "order": [
+      "headline",
+      "stat",
+      "subtitle"
+    ]
+  },
+  "logo": {
+    "position": "bottom-right"
+  },
+  "footer": "Glydy · Airport intelligence",
+  "output": "output/evening-risk.png"
+}

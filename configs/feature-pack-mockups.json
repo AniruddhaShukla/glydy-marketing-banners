@@ -1,0 +1,337 @@
+{
+  "shared": {
+    "canvas": {
+      "size": 1200
+    },
+    "palette": {
+      "accent": "#2FAFC6"
+    },
+    "type": {
+      "headline_size": 66,
+      "subtitle_size": 28
+    },
+    "layout": {
+      "max_headline_lines": 5
+    },
+    "logo": {
+      "position": "top-left",
+      "size": 112
+    },
+    "phone": {
+      "x": 640,
+      "y": 210,
+      "width": 540,
+      "tilt": 4,
+      "text_width": 0.5
+    }
+  },
+  "banners": [
+    {
+      "name": "01-gate-delay-alerts",
+      "badge": "Flight alerts",
+      "headline": "Gate changed?\n*You knew first.*",
+      "subtitle": "Gate changes, delays, boarding and departure, pushed to your phone the moment they happen.",
+      "phone": null,
+      "footer": "Glydy · Flight alerts",
+      "output": "output/feature-pack/01-gate-delay-alerts.png",
+      "type": {
+        "headline_size": 92,
+        "subtitle_size": 32
+      },
+      "layout": {
+        "valign": "top"
+      },
+      "card": {
+        "screenshot": "docs/screenshots/19-push-alerts-crop.png",
+        "crop": [
+          0,
+          613,
+          861,
+          793
+        ],
+        "x": 96,
+        "y": 690,
+        "width": 1008,
+        "radius": 0.056,
+        "text_width": 1.0
+      }
+    },
+    {
+      "name": "02-gate-view",
+      "badge": "Gate view",
+      "headline": "Tap your gate.\n*See exactly where it is.*",
+      "subtitle": "One tap on your gate opens a satellite view of the concourse, with restrooms, food and water around it.",
+      "phone": {
+        "screenshot": "docs/screenshots/08-gate-satellite.png",
+        "tilt": -3,
+        "y": 190
+      },
+      "footer": "Glydy · Airport intelligence",
+      "output": "output/feature-pack/02-gate-view.png"
+    },
+    {
+      "name": "03-assistant-food",
+      "badge": "Glydy assistant",
+      "headline": "What's to eat\n*near gate D40?*",
+      "subtitle": "Ask Glydy anything about your trip. It already knows your flight, your gate and your airport.",
+      "phone": {
+        "screenshot": "docs/screenshots/07-assistant.png",
+        "scroll_y": 520
+      },
+      "footer": "Glydy · Ask about your trip",
+      "output": "output/feature-pack/03-assistant-food.png"
+    },
+    {
+      "name": "09-landing-time",
+      "badge": "Landing time",
+      "headline": "Landing at 12:15 AM.\n*That's 1:15 back home.*",
+      "subtitle": "Glydy shows the landing time where you land and where you left, so the “I've landed” text goes out at a sensible hour.",
+      "phone": {
+        "screenshot": "docs/screenshots/05-arrival-timezone.png",
+        "scroll_y": 1040,
+        "width": 600,
+        "x": 630,
+        "y": 400
+      },
+      "footer": "Glydy · Built for real trips",
+      "output": "output/feature-pack/09-landing-time.png"
+    },
+    {
+      "name": "10-live-activities",
+      "badge": "Live activities",
+      "headline": "Your flight.\n*Right on your Lock Screen.*",
+      "subtitle": "Countdown, gate and where your plane is, before you board.",
+      "phone": null,
+      "type": {
+        "headline_size": 76,
+        "subtitle_size": 30
+      },
+      "layout": {
+        "valign": "top"
+      },
+      "card": {
+        "screenshot": "docs/screenshots/15-live-activity-crop.png",
+        "crop": [
+          29,
+          39,
+          772,
+          355
+        ],
+        "x": 96,
+        "y": 570,
+        "width": 1008,
+        "radius": 0.062,
+        "text_width": 1.0
+      },
+      "footer": "Glydy Plus · Live Activities",
+      "output": "output/feature-pack/10-live-activities.png"
+    },
+    {
+      "name": "12-offline-airports",
+      "badge": "Offline airports",
+      "headline": "No signal.\n*Still know where the restroom is.*",
+      "subtitle": "Save an airport's restrooms, food, water and ATMs before you fly. They're still there in airplane mode.",
+      "phone": null,
+      "card": {
+        "screenshot": "docs/screenshots/16-offline-crop.png",
+        "crop": [
+          0,
+          128,
+          800,
+          741
+        ],
+        "y": 390
+      },
+      "footer": "Glydy Plus · Offline Airports",
+      "output": "output/feature-pack/12-offline-airports.png"
+    },
+    {
+      "name": "14-weather-radar",
+      "badge": "Weather radar",
+      "headline": "Rain on your route?\n*See it on the map.*",
+      "subtitle": "Live NOAA radar across the US, drawn right over your flight path.",
+      "phone": null,
+      "card": {
+        "screenshot": "docs/screenshots/17-radar-crop.png",
+        "y": 350
+      },
+      "footer": "Glydy Plus · Weather Radar",
+      "output": "output/feature-pack/14-weather-radar.png"
+    },
+    {
+      "name": "16-flight-progress",
+      "badge": "Flight progress",
+      "headline": "Boarding? Taxiing? Airborne?\n*Always know where it's at.*",
+      "subtitle": "One bar shows your flight's phase, from the gate to the runway to the sky and back to a gate.",
+      "phone": {
+        "screenshot": "docs/screenshots/03-conditions-pilot-weather.png",
+        "tilt": -3
+      },
+      "footer": "Glydy · Flight progress",
+      "output": "output/feature-pack/16-flight-progress.png"
+    },
+    {
+      "name": "17-arrival-gate",
+      "badge": "Arrival gate",
+      "headline": "Tight connection?\n*Know your arrival gate in the air.*",
+      "subtitle": "Glydy shows the gate you'll pull into, not just the one you left from.",
+      "phone": {
+        "screenshot": "docs/screenshots/05-arrival-timezone.png",
+        "scroll_y": 1040,
+        "tilt": -4,
+        "width": 600,
+        "x": 630,
+        "y": 400
+      },
+      "footer": "Glydy · Arrival gates",
+      "output": "output/feature-pack/17-arrival-gate.png"
+    },
+    {
+      "name": "21-route-map",
+      "badge": "Route map",
+      "headline": "1,253 miles. 3 hours 32.\n*Every flight, mapped.*",
+      "subtitle": "See your route on a satellite map, with the distance and flight time for the trip ahead.",
+      "phone": {
+        "screenshot": "docs/screenshots/02-flight-map.png"
+      },
+      "footer": "Glydy · Route map",
+      "output": "output/feature-pack/21-route-map.png"
+    },
+    {
+      "name": "23-crosscheck",
+      "badge": "Crosscheck",
+      "headline": "Your flight says on time.\n*Glydy says worth watching.*",
+      "subtitle": "Crosscheck looks at what could slow you down, and how confident it is. It's a prediction, not a guarantee.",
+      "phone": {
+        "screenshot": "docs/screenshots/11-crosscheck.png",
+        "tilt": -3,
+        "x": 625
+      },
+      "footer": "Glydy Plus · Crosscheck",
+      "output": "output/feature-pack/23-crosscheck.png"
+    },
+    {
+      "name": "24a-layover",
+      "badge": "Layovers",
+      "headline": "1h 39m in Denver.\n*Which gate is next?*",
+      "subtitle": "Glydy shows your layover between your two flights, and the walk between gates.",
+      "phone": {
+        "screenshot": "docs/screenshots/12-layover-flights.png",
+        "tilt": -3,
+        "x": 625
+      },
+      "footer": "Glydy · Layovers",
+      "output": "output/feature-pack/24a-layover.png"
+    },
+    {
+      "name": "24b-layover-map",
+      "badge": "Layovers",
+      "headline": "Land at B44.\n*Leave from B38.*",
+      "subtitle": "See both gates on one map, and the food and coffee near them.",
+      "phone": {
+        "screenshot": "docs/screenshots/13-layover-map.png",
+        "tilt": -3,
+        "x": 625
+      },
+      "footer": "Glydy · Layovers",
+      "output": "output/feature-pack/24b-layover-map.png"
+    },
+    {
+      "name": "25-baggage-claim",
+      "badge": "Baggage claim",
+      "headline": "Bags at carousel 14.\n*You knew before takeoff.*",
+      "subtitle": "When the airline posts your carousel, it shows up right next to your arrival gate.",
+      "phone": {
+        "screenshot": "docs/screenshots/14-arrival-baggage.png",
+        "scroll_y": 195,
+        "status_bar": 120,
+        "tilt": -3,
+        "x": 625
+      },
+      "footer": "Glydy · Baggage claim",
+      "output": "output/feature-pack/25-baggage-claim.png"
+    },
+    {
+      "name": "26-opening-hours",
+      "badge": "Opening hours",
+      "headline": "Landing at 10:20 PM?\n*The coffee shop closes at 9.*",
+      "subtitle": "Glydy shows opening hours for places near your gate, so you know to eat before you board.",
+      "phone": {
+        "screenshot": "docs/screenshots/13-layover-map.png",
+        "width": 620,
+        "x": 610,
+        "y": -90,
+        "tilt": 0,
+        "text_width": 0.46
+      },
+      "footer": "Glydy · Airport intelligence",
+      "output": "output/feature-pack/26-opening-hours.png",
+      "type": {
+        "headline_size": 58
+      }
+    },
+    {
+      "name": "28-whole-journey",
+      "badge": null,
+      "headline": "Not just your flight.\n*Your whole journey.*",
+      "subtitle": "The aircraft, the airport, the gate, and what's around it.",
+      "canvas": {
+        "background": "#0B0F14"
+      },
+      "palette": {
+        "primary": "#FFFFFF",
+        "secondary": "#9CA3AF",
+        "accent_text": "#5FD0E3",
+        "badge_bg": "#10262C"
+      },
+      "phone": {
+        "screenshot": "docs/screenshots/13-layover-map.png",
+        "x": 625,
+        "y": 120,
+        "tilt": 0
+      },
+      "footer": "Glydy for iPhone",
+      "output": "output/feature-pack/28-whole-journey.png"
+    },
+    {
+      "name": "29-inbound-alerts",
+      "badge": "Inbound aircraft alerts",
+      "headline": "Your plane just landed.\n*Your phone already told you.*",
+      "subtitle": "Get an alert when it lands, and another when it reaches your gate.",
+      "phone": null,
+      "type": {
+        "headline_size": 64,
+        "subtitle_size": 27
+      },
+      "layout": {
+        "valign": "top",
+        "row_gap": 44,
+        "gap": 40
+      },
+      "card": {
+        "screenshot": "docs/screenshots/19-push-alerts-crop.png",
+        "crop": [
+          [
+            0,
+            0,
+            861,
+            228
+          ],
+          [
+            0,
+            247,
+            861,
+            475
+          ]
+        ],
+        "x": 96,
+        "y": 520,
+        "width": 940,
+        "radius": 0.056,
+        "text_width": 1.0
+      },
+      "footer": "Glydy · Flight alerts",
+      "output": "output/feature-pack/29-inbound-alerts.png"
+    }
+  ]
+}

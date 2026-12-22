@@ -1,0 +1,26 @@
+{
+  "name": "rotation-cascade",
+  "badge": "The domino effect",
+  "headline": "One late morning.\n*Five late flights.*",
+  "subtitle": "Your aircraft flies 4–6 legs a day. Glydy follows every one of them, so you see the delay coming hours before the board does.",
+  "rotation": {
+    "title": "Today's rotation · one aircraft",
+    "stops": [
+      { "code": "SEA", "time": "6:10a" },
+      { "code": "DEN", "time": "9:55a" },
+      { "code": "ORD", "time": "1:40p" },
+      { "code": "ATL", "time": "4:25p" },
+      { "code": "MIA", "time": "7:50p", "you": "Your flight" }
+    ],
+    "segments": [
+      { "label": "+35m", "status": "late" },
+      { "label": "+45m", "status": "late" },
+      { "label": "+50m", "status": "late" },
+      { "label": "+65m", "status": "late" }
+    ]
+  },
+  "layout": { "order": ["headline", "subtitle", "rotation"] },
+  "logo": { "position": "bottom-right" },
+  "footer": "Glydy for iPhone",
+  "output": "output/rotation-cascade.png"
+}

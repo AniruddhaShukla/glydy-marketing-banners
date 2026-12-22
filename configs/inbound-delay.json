@@ -1,0 +1,13 @@
+{
+  "name": "inbound-delay",
+  "badge": "Inbound aircraft intel",
+  "headline": "Your flight is on time.\n*Your plane isn't.*",
+  "subtitle": "Because commercial aircraft fly multiple legs a day, a single morning delay cascades into your evening departure. Local weather can be pristine while your plane is still trapped miles away.",
+  "stat": {
+    "value": "40%",
+    "label": "of flight delays are caused by a late-arriving inbound aircraft."
+  },
+  "logo": { "position": "top-right" },
+  "footer": "Glydy · Track the plane behind your flight",
+  "output": "output/inbound-delay.png"
+}
